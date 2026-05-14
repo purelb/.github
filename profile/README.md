@@ -1,0 +1,1 @@
+PureLB is a Kubernetes Service LoadBalancer for bare metal deployments. It allocates IP addresses from configured pools, uses standard Linux networking and optionally BGP to announce them, giving your services external reachability.
